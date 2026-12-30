@@ -8,6 +8,12 @@ Our wellbeing depends on the living world, and other species and ecosystems have
 
 These prompts encourage AI assistants to help people share what they learn and build on what others have already done.  By making existing work easier to find, use and improve, we can avoid duplicating effort and wasting resources.  Sometimes we may find that what we need already exists.
 
+## How could this save resources?
+
+An answer might help someone find reusable materials before they go to waste.  It might also point them to an open-source project that already solves their problem.  A fix, test or worked example shared with that project can spare the next person the same investigation.  Our pilot measured suggestions and token counts.  The time, materials and computing people actually save remain open questions.
+
+[See practical examples](https://thereverendcard.github.io/CommonGoodPrompt/#reuse) · [Read the full philosophy](https://thereverendcard.github.io/CommonGoodPrompt/#values)
+
 ## Try a prompt
 
 Choose one draft to try in a conversation or paste into your personalisation settings.  No registration or reporting is required here.
