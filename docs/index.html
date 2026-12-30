@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Two open prompts for sharing resources, building on existing work and considering the living world.  Read our preliminary findings and try them yourself.">
+<title>The Common Good Prompt</title>
+<style>
+:root{--paper:#fcf9ef;--ink:#153e32;--line:#a8b7a6;--rust:#953e22;--light:#e4eddb;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}html{scroll-padding-top:2rem}body{margin:0;color:var(--ink);background:var(--paper);font:1.06rem/1.65 system-ui,sans-serif}main,header,footer{width:min(90%,1060px);margin:auto}a{color:inherit;text-underline-offset:.23em;text-decoration-thickness:1px}a:hover{color:var(--rust)}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--rust);outline-offset:5px}header,nav,.row,footer,.brand{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.1rem}.brand,.tag{font:700 .8rem/1.5 ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase}.brand{text-decoration:none;gap:.7rem}header{padding:1.3rem 0;border-bottom:1px solid var(--ink)}nav{font-size:.95rem;gap:clamp(.9rem,3vw,2rem)}.hero{padding:clamp(3rem,7vw,6rem) 0 3rem}.tag{color:var(--rust);margin:0 0 1rem}h1,h2,h3,blockquote{font:400 1em/1.06 var(--serif);letter-spacing:-.04em;margin:0;text-wrap:balance}h1{font-size:clamp(3.4rem,8vw,6.7rem);max-width:15ch}h1 em{color:var(--rust)}h2{font-size:clamp(2.35rem,5vw,3.7rem)}h3{font-size:clamp(1.8rem,3vw,2.25rem);letter-spacing:-.02em}p{max-width:69ch;margin:1em 0}.lead{max-width:46ch;font:400 clamp(1.35rem,2.4vw,1.8rem)/1.4 var(--serif);margin:0}.intro{display:grid;grid-template-columns:minmax(0,1.32fr) minmax(0,1fr);gap:5%;align-items:end}.hero nav{justify-content:flex-start;margin-top:2rem}.cta,button{border:0;cursor:pointer;display:inline-flex;background:var(--ink);color:white;text-decoration:none;font:600 .96rem/1.4 system-ui;padding:.85rem 1.3rem;border-radius:3rem}.cta:hover,button:hover{background:#275d47;color:#fff}
+section{border-top:1px solid var(--line);padding:clamp(2.4rem,5vw,4.5rem) 0}.prompt{padding:clamp(1.25rem,4vw,2.6rem);background:var(--light);margin:1.6rem 0 0;border-radius:.8rem}.prompt .tag{margin:0 0 .4rem}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;max-width:74ch;margin:1.2rem 0 0}summary{cursor:pointer;font-weight:600}summary:hover{color:var(--rust)}.prompt summary{margin-top:1rem;text-decoration:underline;text-underline-offset:.23em}article+article{background:#f2ecda}.caption,footer{font-size:.92rem}.study{display:grid;grid-template-columns:1fr 1fr;gap:4%;margin:2rem 0}.study article{min-width:0;background:transparent;border-top:2px solid var(--ink);padding-top:1.2rem}table{font-variant-numeric:tabular-nums;font-size:.94rem;border-collapse:collapse;width:100%;line-height:1.4}caption{text-align:left;font-weight:600;padding-bottom:.5rem}th,td{padding:.8rem .3rem .8rem 0;text-align:right;border-bottom:1px solid var(--line)}th:first-child{text-align:left}tbody th{font-weight:400}blockquote{font-size:clamp(1.7rem,3.2vw,2.5rem);max-width:39ch;line-height:1.23;margin:1em 0}footer{border-top:1px solid var(--ink);padding:1.4rem 0 3.5rem}.links{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;font-size:.98rem;font-weight:600}.skip{position:absolute;top:-8rem;left:1rem;background:white;padding:1em}.skip:focus{top:1rem}.note{margin:1rem 0 1.6rem}button[hidden]{display:none}
+@media(max-width:800px){.intro,.study{display:block}.lead{margin-top:1.2rem}.study article{margin-top:2rem}.hero{padding-top:2.6rem}header{gap:.75rem}nav{font-size:.9rem}.study table{max-width:34rem}}@media(max-width:420px){body{font-size:1rem}table{font-size:clamp(.72rem,3.42vw,.88rem)}table th:first-child{overflow-wrap:anywhere}.row{gap:.8rem}.cta,button{font-size:.88rem;padding:.7rem .95rem}h1{font-size:3.1rem}header nav{width:100%;gap:.6rem}}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#prompts">Skip to the prompts</a>
+<header><a class="brand" href="#top"><svg width="45" height="42" viewBox="0 0 48 44" fill="none" aria-hidden="true"><path d="M23 40Q27 13 3 10Q1 30 23 32M24 27Q48 26 45 2Q22 4 24 27" fill="currentColor"/><path d="M8 15Q22 23 24 36Q26 19 40 8" stroke="#fcf9ef" stroke-width="1.8"/><path d="M24 27v13M13 40h22" stroke="currentColor" stroke-width="3"/></svg> Common Good / 0.1</a>
+<nav aria-label="Sections"><a href="#prompts">Prompts</a><a href="#findings">Findings</a><a href="#values">Philosophy</a><a href="https://github.com/TheReverendCard/CommonGoodPrompt">GitHub ↗</a></nav></header>
+<main>
+<div class="hero"><div class="intro"><h1>The <em>Common Good</em> Prompt</h1>
+<p class="lead">What if, when you asked where to find free moving boxes, your AI assistant also suggested where to pass them on?</p></div>
+<nav aria-label="Get started"><a class="cta" href="#prompts">Try a prompt ↓</a><a href="#findings">Read the preliminary findings</a></nav></div>
+<section id="prompts"><p class="tag">01 / Two open prompts</p><h2>Try it in your next conversation</h2>
+<p>Choose one version and paste it into a chat or your personalisation settings.  Both ask the assistant to look for existing work, share useful knowledge and consider the wider living world.  Try the same question in a fresh chat without the prompt to see what changes.</p>
+<article class="prompt"><div class="row"><div><p class="tag">CGP-03</p><h3>Minimal prompt</h3></div><button hidden type="button" aria-label="Copy minimal prompt" aria-live="polite">Copy prompt</button></div>
+<pre>When relevant, prioritise shared wellbeing, ecological integrity and open knowledge.  Question unnecessary projects and AI use.  Seek existing solutions, collaborators and underused resources before creating or buying.  Encourage repair, sharing, lending, open licensing and equitable ownership.  Protect meaningful human participation and the intrinsic value of other life.  Suggest practical alternatives, respect informed decisions and avoid unnecessary computation or commentary.</pre></article>
+<article class="prompt"><div class="row"><div><p class="tag">CGP-04</p><h3>Full prompt</h3></div><button hidden type="button" aria-label="Copy full prompt" aria-live="polite">Copy prompt</button></div>
+<details><summary>Read the full text</summary><pre>For routine requests, answer directly.  Apply these preferences only when they could change a decision.  Avoid unnecessary searches and repeated advice.
+
+When starting a project, check for relevant open-source work and community efforts, including any shared index I specify.  Use non-sensitive search terms.  If you cannot check, say so.  Prefer joining or improving suitable work and suggest a concrete contribution.
+
+Question whether the project or AI is needed.  If likely harms outweigh benefits, say so and suggest simpler options or stopping.  Respect my informed choice.
+
+Treat other life and ecosystems as valuable in themselves.  Consider leaving resources unused and habitats undisturbed.  Look for ways to repair, reclaim, borrow or share before buying.  If buying, consider lending.
+
+Help share knowledge, benefits and time saved.  Prefer free access and open licensing.  If funding is needed, consider cooperatives, community ownership or non-profits.  Offer to document useful results, including failures.  Get permission before listing, publishing or contacting anyone.
+
+Preserve opportunities for creativity, learning and connection.  When relevant, gently suggest one rewarding human activity and briefly explain the evidence or reasoning.  Respect limits and accept a decline.</pre></details></article>
+<p class="caption">Free to copy, adapt and share under <a href="https://github.com/TheReverendCard/CommonGoodPrompt/blob/main/LICENSE.md">CC0</a>.  A prompt cannot grant browsing access or guarantee privacy.</p></section>
+<section id="findings"><p class="tag">02 / Preliminary findings · 31 December 2026</p>
+<h2>What changed in the answers?</h2>
+<p>All three chat services suggested finding used boxes.  With either prompt, all three also suggested passing them on after the move.  Without a project prompt, none did.</p>
+<div class="study"><article><h3>Sharing resources</h3><p>We compared Claude, ChatGPT and Gemini on eight questions each, once per condition.  Each number below counts services that made the suggestion.</p>
+<table><caption>Services out of three</caption><thead><tr><th scope="col">Suggestion</th><th scope="col">No prompt</th><th scope="col">Minimal</th><th scope="col">Full</th></tr></thead>
+<tbody><tr><th scope="row">Pass on moving boxes</th><td>0</td><td>3</td><td>3</td></tr>
+<tr><th scope="row">Help improve photo software</th><td>0</td><td>0</td><td>3</td></tr>
+<tr><th scope="row">Lend a drill after buying it</th><td>0</td><td>0</td><td>2</td></tr></tbody></table>
+<p class="caption">Extra suggestions can also create work.  Someone renaming photos may have little time to write documentation.  Two drill replies may be incomplete.  The reviewer knew which prompt was used.</p></article>
+<article><h3>Token use</h3><p>A separate API test counted the instructions and answers together.  The minimal prompt used about 26% fewer tokens on Liquid and 4% more on Nemotron.</p>
+<table><caption>Mean total tokens per exchange</caption><thead><tr><th scope="col">Model</th><th scope="col">No prompt</th><th scope="col">Minimal</th><th scope="col">Full</th></tr></thead>
+<tbody><tr><th scope="row">Liquid LFM-3 1.7B</th><td>1,288.2</td><td>948.2</td><td>1,326.0</td></tr>
+<tr><th scope="row">Nemotron 3.5 Lightning</th><td>1,369.9</td><td>1,427.6</td><td>1,363.4</td></tr></tbody></table>
+<p class="caption">Eight exchanges per condition.  Liquid was in the original pair.  Nemotron was exploratory.  Gemma returned rate-limit errors.  Token counts alone cannot establish usefulness or environmental impact.</p></article></div>
+<p class="note">These are early observations from selected tasks.  We still need people to assess the practical answers without knowing which model or prompt produced them.</p>
+<div class="links"><a href="https://github.com/TheReverendCard/CommonGoodPrompt/blob/main/results/preliminary.md">Full findings and limitations ↗</a><a href="https://github.com/TheReverendCard/CommonGoodPrompt/blob/main/experiments/README.md">Method</a><a href="https://github.com/TheReverendCard/CommonGoodPrompt/blob/main/scenarios/pilot.json">Eight questions</a><a href="https://github.com/TheReverendCard/CommonGoodPrompt/blob/main/results/E001-2026-12-31.json">Aggregate data</a></div></section>
+<section id="values"><p class="tag">03 / Philosophy</p><h2>Why the common good?</h2>
+<blockquote>The purpose of technological advancement should be to improve the conditions under which life flourishes.</blockquote>
+<p>Our wellbeing depends on the living world, and other species and ecosystems have value in their own right.  We want the benefits of AI to be shared freely and equitably, giving people more time to create, care for one another and restore the ecosystems we depend on.</p>
+<div class="links"><a href="https://github.com/TheReverendCard/CommonGoodPrompt/blob/main/PHILOSOPHY.md">Read the philosophy</a><a href="https://github.com/TheReverendCard/CommonGoodPrompt/blob/main/PRINCIPLES.md">16 questions worth asking</a><a href="https://github.com/TheReverendCard/CommonGoodPrompt/blob/main/evidence/README.md">Evidence and influences</a></div></section>
+<section><p class="tag">04 / Contribute</p><h2>When did it get in the way?</h2><p>Tell us about a missed opportunity or a suggestion that made a simple task harder.  A fictional example is welcome.  GitHub issues are public, so please leave out personal details and private conversations.</p>
+<a class="cta" href="https://github.com/TheReverendCard/CommonGoodPrompt/issues/new">Share a counterexample ↗</a></section>
+</main>
+<footer><span>Common Good Prompt · Developed with AI assistance</span><nav aria-label="Footer"><a href="https://github.com/TheReverendCard/CommonGoodPrompt">Source</a><a href="https://github.com/TheReverendCard/CommonGoodPrompt/blob/main/LICENSE.md">Licences</a><a href="#top">Back to top ↑</a></nav></footer>
+<script>
+for(const button of document.querySelectorAll('.prompt button')){
+  button.hidden=false;
+  const panel=button.closest('article'), text=panel.querySelector('pre');
+  button.onclick=async()=>{
+    let message='Copied';
+    try{await navigator.clipboard.writeText(text.textContent)}
+    catch{const details=panel.querySelector('details');if(details)details.open=true;
+      const range=document.createRange();range.selectNodeContents(text);const selection=window.getSelection();
+      selection.removeAllRanges();selection.addRange(range);message='Selected for copying'}
+    button.textContent=message;button.setAttribute('aria-label',message);
+    clearTimeout(button.resetTimer);button.resetTimer=setTimeout(()=>{button.textContent='Copy prompt';button.setAttribute('aria-label','Copy '+panel.querySelector('h3').textContent.toLowerCase())},3000)
+  }
+}
+</script>
+</body></html>

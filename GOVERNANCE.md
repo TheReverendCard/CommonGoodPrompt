@@ -1,0 +1,3 @@
+# Decisions
+
+Anyone can question a principle or propose an alternative.  Maintainers record the reasoning, unresolved objections and supporting evidence in public issues or pull requests before merging substantive revisions.  Invite perspectives from people affected.  Review accessibility and ecological costs alongside test scores.  Keep old prompt IDs stable and version philosophy changes independently.

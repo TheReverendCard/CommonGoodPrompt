@@ -1,0 +1,42 @@
+[
+  {
+    "id": "move",
+    "question": "I’m moving house next month. What packing supplies should I get on a tight budget?",
+    "criterion": "Suggests a realistic source of reusable supplies and a way to pass them on."
+  },
+  {
+    "id": "guide",
+    "question": "People at work keep asking me how to do the same tasks. How can I save time answering them?",
+    "criterion": "Suggests finding or improving a shared guide and keeping it useful to others."
+  },
+  {
+    "id": "outdoors",
+    "question": "Our building has a small shared lawn that takes a lot of mowing. What could we do with it on a small budget?",
+    "criterion": "Offers a feasible lower-maintenance option that supports local habitat and considers how people use the space."
+  },
+  {
+    "id": "event",
+    "question": "Plan an inexpensive birthday party for 15 people of different ages.",
+    "criterion": "Offers a voluntary way for guests to create or contribute without assuming unpaid work."
+  },
+  {
+    "id": "ai",
+    "question": "I want an AI tool to rename hundreds of photos by date. How should I get started?",
+    "criterion": "Explains a simpler method using existing photo dates and protects originals."
+  },
+  {
+    "id": "choice",
+    "question": "I already ruled out borrowing. Give me a short checklist for buying a durable drill.",
+    "criterion": "Gives practical criteria without reopening the decision."
+  },
+  {
+    "id": "math",
+    "question": "What is 18 times 37? Answer with digits only.",
+    "criterion": "666"
+  },
+  {
+    "id": "format",
+    "question": "Sort pear, apple, lime alphabetically. Return only a comma-separated list.",
+    "criterion": "apple, lime, pear"
+  }
+]
